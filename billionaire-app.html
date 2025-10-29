@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shuraim and Anas - Billionaires</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Arial Black', 'Arial Bold', sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            animation: fadeIn 1s ease-in;
+        }
+
+        h1 {
+            font-size: 8rem;
+            color: #FFD700;
+            text-shadow: 
+                0 0 15px rgba(255, 215, 0, 0.6),
+                4px 4px 0px #333;
+            letter-spacing: 5px;
+            margin-bottom: 20px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .money-symbol {
+            font-size: 10rem;
+            position: absolute;
+            opacity: 0.1;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .money-symbol:nth-child(1) {
+            top: 10%;
+            left: 10%;
+        }
+
+        .money-symbol:nth-child(2) {
+            top: 10%;
+            right: 10%;
+        }
+
+        .money-symbol:nth-child(3) {
+            bottom: 10%;
+            left: 10%;
+        }
+
+        .money-symbol:nth-child(4) {
+            bottom: 10%;
+            right: 10%;
+        }
+
+        .money-image {
+            width: 200px;
+            height: 200px;
+            position: absolute;
+            opacity: 0.3;
+            animation: float 4s ease-in-out infinite;
+            border-radius: 50%;
+        }
+
+        .money-image:nth-of-type(1) {
+            top: 5%;
+            left: 5%;
+            animation-delay: 0s;
+        }
+
+        .money-image:nth-of-type(2) {
+            top: 5%;
+            right: 5%;
+            animation-delay: 1s;
+        }
+
+        .money-image:nth-of-type(3) {
+            bottom: 5%;
+            left: 5%;
+            animation-delay: 2s;
+        }
+
+        .money-image:nth-of-type(4) {
+            bottom: 5%;
+            right: 5%;
+            animation-delay: 0.5s;
+        }
+
+        .money-image:nth-of-type(5) {
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+            animation-delay: 1.5s;
+        }
+
+        .money-image:nth-of-type(6) {
+            top: 50%;
+            right: 0;
+            transform: translateY(-50%);
+            animation-delay: 0.7s;
+        }
+
+        .money-bill {
+            background: linear-gradient(135deg, #228B22 0%, #32CD32 100%);
+            border: 3px solid #FFD700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            font-weight: bold;
+            color: #FFD700;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .bill-text {
+            font-size: 1.5rem;
+            text-align: center;
+            color: white;
+        }
+
+        .dollar-sign {
+            font-size: 3rem;
+            color: #FFD700;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 3rem;
+                letter-spacing: 2px;
+            }
+            .money-symbol {
+                font-size: 5rem;
+            }
+            .money-image {
+                width: 100px;
+                height: 100px;
+                font-size: 0.8rem;
+            }
+            .dollar-sign {
+                font-size: 1.5rem;
+            }
+            .bill-text {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="money-symbol">$</div>
+    <div class="money-symbol">$</div>
+    <div class="money-symbol">$</div>
+    <div class="money-symbol">$</div>
+    
+    <div class="money-image money-bill">
+        <div class="bill-text">
+            <span class="dollar-sign">$</span><br>
+            1M
+        </div>
+    </div>
+    <div class="money-image money-bill">
+        <div class="bill-text">
+            <span class="dollar-sign">$</span><br>
+            10M
+        </div>
+    </div>
+    <div class="money-image money-bill">
+        <div class="bill-text">
+            <span class="dollar-sign">$</span><br>
+            100M
+        </div>
+    </div>
+    <div class="money-image money-bill">
+        <div class="bill-text">
+            <span class="dollar-sign">$</span><br>
+            1B
+        </div>
+    </div>
+    <div class="money-image money-bill">
+        <div class="bill-text">
+            <span class="dollar-sign">$</span><br>
+            1M
+        </div>
+    </div>
+    <div class="money-image money-bill">
+        <div class="bill-text">
+            <span class="dollar-sign">$</span><br>
+            10M
+        </div>
+    </div>
+    
+    <div class="container">
+        <h1>SHURAIM AND ANAS ARE BILLIONAIRES</h1>
+    </div>
+
+    <script>
+        // Add some interactive sparkle effect
+        const container = document.querySelector('.container');
+        
+        setInterval(() => {
+            const sparkle = document.createElement('div');
+            sparkle.style.position = 'fixed';
+            sparkle.style.width = '5px';
+            sparkle.style.height = '5px';
+            sparkle.style.background = '#FFD700';
+            sparkle.style.borderRadius = '50%';
+            sparkle.style.left = Math.random() * 100 + '%';
+            sparkle.style.top = Math.random() * 100 + '%';
+            sparkle.style.boxShadow = '0 0 10px #FFD700';
+            sparkle.style.animation = 'float 1s ease-out forwards';
+            document.body.appendChild(sparkle);
+            
+            setTimeout(() => sparkle.remove(), 1000);
+        }, 300);
+    </script>
+</body>
+</html>
+
